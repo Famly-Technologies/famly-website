@@ -1,0 +1,52 @@
+/* Shared styles for privacy.html and terms.html. */
+:root {
+  --primary: #3b3fb6;
+  --text: #15162e;
+  --muted: #5d5f7a;
+  --bg: #f6f6fb;
+  --card: #fff;
+  --border: #e3e3ef;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #ececf6;
+    --muted: #a6a8c4;
+    --bg: #12132b;
+    --card: #1b1c3a;
+    --border: #2c2d52;
+    --primary: #9ea1f5;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+.legal { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+.legal__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-family: Nunito, sans-serif; font-weight: 900; font-size: 22px; }
+.lang a { color: var(--primary); font-weight: 600; text-decoration: none; margin-left: 12px; }
+h1 { font-family: Nunito, sans-serif; font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-family: Nunito, sans-serif; font-size: 21px; margin: 32px 0 8px; }
+.updated { color: var(--muted); margin: 0 0 24px; }
+.box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; margin: 20px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; }
+a { color: var(--primary); }
+hr { border: 0; border-top: 1px solid var(--border); margin: 56px 0 40px; }
+.todo { background: #ffe08a; color: #3a2a00; padding: 0 4px; border-radius: 4px; }
+footer { color: var(--muted); font-size: 14px; margin-top: 48px; }
+
+/* One language at a time once legal.js runs (both stay visible without JavaScript). */
+.lang { display: flex; align-items: center; gap: 12px; }
+.lang .switch { display: flex; background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 3px; }
+.lang button { border: 0; background: transparent; color: var(--muted); font: 700 13px Inter, system-ui, sans-serif; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--primary); color: #fff; }
+.lang a { margin-left: 0; }
+html.js hr.lang-split { display: none; }
+html.js[data-lang="ms"] section#en,
+html.js[data-lang="en"] section#ms { display: none; }
