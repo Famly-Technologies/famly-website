@@ -74,7 +74,7 @@
     "pricing.plus3": "50 shopping lists & 50 budgets",
     "pricing.plus4": "Full history & 12-month trends",
     "pricing.plus5": "3 reminders per event",
-    "pricing.fine": "Subscriptions are purchased in the app through the App Store or Google Play and renew automatically until cancelled. Prices may vary with store tax settings.",
+    "pricing.fine": "On the web, card payments are processed securely by Stripe. In the iOS and Android apps, subscriptions are purchased through the App Store or Google Play. Subscriptions renew automatically until cancelled, and can be cancelled at any time.",
     "trust.title": "Famly is a notebook, not a bank",
     "trust.body": "Famly does not hold, transfer or safeguard your money. All balances and payments in the app are records to help your family discuss and plan. Actual payments are still made through your own bank or e-wallet.",
     "trust.body2": "Financial data is only visible to family members who have been given access.",

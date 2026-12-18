@@ -15,9 +15,20 @@ Buka `index.html` terus dalam pelayar, atau jalankan:
     npx serve .
 
 ## Deploy
-Website ini boleh di-host di mana-mana hos statik, contohnya Netlify, Vercel, Cloudflare Pages atau GitHub Pages. Muat naik folder ini sahaja.
+Di-host di Cloudflare (Workers & Pages), disambungkan ke repo GitHub ini.
+Setiap push ke `main` dideploy secara automatik dalam kira-kira 30 saat.
+Untuk undur, pilih versi lama dalam senarai Deployments dan tekan Deploy.
 
-## Perlu dikemas kini sebelum pelancaran
-- Lencana "Akan datang di App Store / Google Play" sengaja tidak boleh diklik. Tukar kepada pautan stor sebenar selepas app diterbitkan.
+## Halaman undang-undang
+- Dasar Privasi: https://famlytechnologies.com/privacy
+- Terma Perkhidmatan: https://famlytechnologies.com/terms
+Guna URL ini untuk App Store Connect dan Google Play Console.
+
+## Perlu dikemas kini
+- Tambah butang "Cuba Famly" ke https://app.famlytechnologies.com selepas
+  app web live. Jangan tambah sebelum itu (pautan mati).
+- Lencana "Akan datang di App Store / Google Play" sengaja tidak boleh
+  diklik. Tukar kepada pautan stor sebenar selepas app diterbitkan.
 - Harga dan had pelan mesti sama dengan `Famly/docs/SUBSCRIPTIONS.md`.
-- App Store dan Play Store memerlukan URL Dasar Privasi dan Terma. Halaman ini belum dibuat.
+- Jika maklumat syarikat, e-mel atau wilayah pelayan berubah, kemas kini
+  privacy.html dan terms.html (BM dan EN) serta tarikh berkuat kuasa.
