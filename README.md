@@ -22,6 +22,7 @@ Untuk undur, pilih versi lama dalam senarai Deployments dan tekan Deploy.
 ## Halaman undang-undang
 - Dasar Privasi: https://famlytechnologies.com/privacy
 - Terma Perkhidmatan: https://famlytechnologies.com/terms
+- Sokongan: https://famlytechnologies.com/support
 Guna URL ini untuk App Store Connect dan Google Play Console.
 
 ## Perlu dikemas kini
