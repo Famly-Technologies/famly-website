@@ -1,6 +1,6 @@
-# Famly website
+# Hubna website
 
-Laman pemasaran statik untuk app Famly. Ia hanya HTML, CSS dan JS, tanpa build step.
+Laman pemasaran statik untuk app Hubna. Ia hanya HTML, CSS dan JS, tanpa build step.
 Folder ini berasingan daripada projek app (`../Famly`).
 
 ## Fail
@@ -25,7 +25,7 @@ Untuk undur, pilih versi lama dalam senarai Deployments dan tekan Deploy.
 Guna URL ini untuk App Store Connect dan Google Play Console.
 
 ## Perlu dikemas kini
-- Tambah butang "Cuba Famly" ke https://app.famlytechnologies.com selepas
+- Tambah butang "Cuba Hubna" ke https://app.famlytechnologies.com selepas
   app web live. Jangan tambah sebelum itu (pautan mati).
 - Lencana "Akan datang di App Store / Google Play" sengaja tidak boleh
   diklik. Tukar kepada pautan stor sebenar selepas app diterbitkan.

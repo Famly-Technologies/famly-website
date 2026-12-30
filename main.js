@@ -1,4 +1,4 @@
-// Famly website: language toggle (BM/EN), mobile menu, scroll reveal.
+// Hubna website: language toggle (BM/EN), mobile menu, scroll reveal.
 // Bahasa Melayu text lives in index.html; English overrides are below.
 (function () {
   "use strict";
@@ -33,7 +33,7 @@
     "features.eyebrow": "Everything in one place",
     "features.title": "What your family needs, every day",
     "f1.t": "Split Bills",
-    "f1.d": "Record who paid for what. Split equally or by custom amounts, and Famly works out who owes whom.",
+    "f1.d": "Record who paid for what. Split equally or by custom amounts, and Hubna works out who owes whom.",
     "f2.t": "Family wallet",
     "f2.d": "Log income and spending by category, set monthly budgets and see where the money goes.",
     "f3.t": "Bills & reminders",
@@ -44,7 +44,7 @@
     "f5.d": "Weddings, clinic appointments, school sports day. Every family event with reminders for each member.",
     "f6.t": "Member roles",
     "f6.d": "Owner, Admin and Member. Invite family with a link, and control who can see financial details.",
-    "goals.badge": "Famly Plus",
+    "goals.badge": "Hubna Plus",
     "goals.title": "Savings Goals: save for your family's dreams",
     "goals.lead": "Raya, umrah, school holidays, an emergency fund. Set a target and date, record each member's savings, and see how much to save each month to get there on time.",
     "goals.l1": "Progress and projected completion date",
@@ -59,7 +59,7 @@
     "goals.caption": "Sample screen. Figures are illustrative only.",
     "pricing.eyebrow": "Simple pricing",
     "pricing.title": "Start free. Upgrade when you need to.",
-    "pricing.sub": "One Plus subscription covers your whole family in Famly.",
+    "pricing.sub": "One Plus subscription covers your whole family in Hubna.",
     "pricing.forever": "Forever",
     "pricing.free1": "Up to 5 family members",
     "pricing.free2": "1 active shopping list",
@@ -75,20 +75,20 @@
     "pricing.plus4": "Full history & 12-month trends",
     "pricing.plus5": "3 reminders per event",
     "pricing.fine": "On the web, card payments are processed securely by Stripe. In the iOS and Android apps, subscriptions are purchased through the App Store or Google Play. Subscriptions renew automatically until cancelled, and can be cancelled at any time.",
-    "trust.title": "Famly is a notebook, not a bank",
-    "trust.body": "Famly does not hold, transfer or safeguard your money. All balances and payments in the app are records to help your family discuss and plan. Actual payments are still made through your own bank or e-wallet.",
+    "trust.title": "Hubna is a notebook, not a bank",
+    "trust.body": "Hubna does not hold, transfer or safeguard your money. All balances and payments in the app are records to help your family discuss and plan. Actual payments are still made through your own bank or e-wallet.",
     "trust.body2": "Financial data is only visible to family members who have been given access.",
     "faq.title": "Frequently asked questions",
-    "faq.q1": "Is Famly free?",
-    "faq.a1": "Yes. The Free plan can be used forever. Famly Plus is an option for families who want more members, Savings Goals and full history.",
+    "faq.q1": "Is Hubna free?",
+    "faq.a1": "Yes. The Free plan can be used forever. Hubna Plus is an option for families who want more members, Savings Goals and full history.",
     "faq.q2": "Does every member need to subscribe to Plus?",
-    "faq.a2": "No. One owner or admin subscribes, and Plus applies to that whole family in Famly. This is not Apple or Google Family Sharing.",
-    "faq.q3": "Can I pay bills directly from Famly?",
-    "faq.a3": "No. Famly only keeps records. Pay as usual, then mark the bill as paid in the app.",
+    "faq.a2": "No. One owner or admin subscribes, and Plus applies to that whole family in Hubna. This is not Apple or Google Family Sharing.",
+    "faq.q3": "Can I pay bills directly from Hubna?",
+    "faq.a3": "No. Hubna only keeps records. Pay as usual, then mark the bill as paid in the app.",
     "faq.q4": "What happens to my goals if I stop subscribing?",
     "faq.a4": "Existing goals stay viewable and can be deleted, but cannot be added to or updated until you subscribe again.",
-    "faq.q5": "When will Famly be available?",
-    "faq.a5": "Famly is in development and will launch on the App Store and Google Play soon.",
+    "faq.q5": "When will Hubna be available?",
+    "faq.a5": "Hubna is in development and will launch on the App Store and Google Play soon.",
     "foot.tag": "Run your household, together."
   };
 
@@ -110,7 +110,7 @@
       if (v != null) el.innerHTML = v; // static strings defined in this file only
     });
     document.documentElement.lang = lang;
-    document.title = lang === "en" ? "Famly: Run your family's money & home, together" : originalTitle;
+    document.title = lang === "en" ? "Hubna: Run your family's money & home, together" : originalTitle;
     document.querySelectorAll("[data-lang]").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
     });
